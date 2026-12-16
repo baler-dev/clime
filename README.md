@@ -4,8 +4,8 @@
 ## Overview
 
 `{clime}` is a Rust-style command line interface (CLI) parser library in
-R. This is a `box-bale` module, where it is used to write a CLI package
-under `{box}` module
+R. This is a `box-bale` module, where it is used to write a CLI package,
+composed through under`{box}` module.
 
 ## Installation
 
